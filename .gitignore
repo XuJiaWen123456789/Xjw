@@ -12,7 +12,7 @@ logs/
 *.log
 
 # 铏氭嫙鐜
-venv_graph/
+venv_spell_check/
 venv/
 env/
 .venv/
@@ -34,22 +34,12 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# 数据集处理缓存
-data/spell_check/processed/
-*.arrow
-*.parquet
-*.bin
-*.zst
+#鏁版嵁鏂囦欢
+data/
 
-# 数据集处理缓存
-data/spell_check/processed/
-*.arrow
-*.parquet
-*.bin
-*.zst
+src/agent/
+src/configs/__pycache__/
+src/models/
 
-data/spell_check/processed/
-*.arrow
-*.parquet
-*.bin
-*.zst
+
+

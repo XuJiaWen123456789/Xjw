@@ -1,6 +1,6 @@
 from langchain.chat_models import init_chat_model
 from langchain.agents import create_agent 
-from models import CorrectionResult, ErrorDetail # type: ignore
+from agent.models import CorrectionResult, ErrorDetail # type: ignore
 from langchain.tools import tool
 from typing import List
 import re
