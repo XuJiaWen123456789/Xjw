@@ -1,0 +1,55 @@
+# æ¨¡å‹æƒé‡&é¢„è®­ç»ƒæ¨¡å‹
+checkpoint/
+pretrained/
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# æ—¥å¿—
+logs/
+*.log
+
+# è™šæ‹Ÿç¯å¢ƒ
+venv_graph/
+venv/
+env/
+.venv/
+
+# ç¯å¢ƒå¯†é’¥æ–‡ä»¶
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Pythonç¼“å­˜
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# å…¶ä»–
+.DS_Store
+Thumbs.db
+
+# Êı¾İ¼¯´¦Àí»º´æ
+data/spell_check/processed/
+*.arrow
+*.parquet
+*.bin
+*.zst
+
+# Êı¾İ¼¯´¦Àí»º´æ
+data/spell_check/processed/
+*.arrow
+*.parquet
+*.bin
+*.zst
+
+data/spell_check/processed/
+*.arrow
+*.parquet
+*.bin
+*.zst

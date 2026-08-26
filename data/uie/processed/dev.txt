@@ -1,0 +1,117 @@
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [{"text": "CAREMiLLE", "start": 0, "end": 9}], "prompt": "品牌"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [{"text": "M01醉蔷薇", "start": 31, "end": 37}], "prompt": "类别"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [{"text": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏", "start": 0, "end": 30}], "prompt": "商品"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [{"text": "口红", "start": 15, "end": 17}, {"text": "唇膏", "start": 28, "end": 30}], "prompt": "香水彩妆"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [{"text": "滋润", "start": 20, "end": 22}, {"text": "保湿", "start": 22, "end": 24}], "prompt": "功效"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [{"text": "CAREMiLLE", "start": 0, "end": 9}, {"text": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏", "start": 0, "end": 30}], "prompt": "商品"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [{"text": "口红", "start": 15, "end": 17}, {"text": "唇膏", "start": 28, "end": 30}], "prompt": "香水彩妆"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [{"text": "滋润", "start": 20, "end": 22}, {"text": "保湿", "start": 22, "end": 24}], "prompt": "功效"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [{"text": "M03赤茶", "start": 31, "end": 36}], "prompt": "类别"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [{"text": "小米", "start": 0, "end": 2}], "prompt": "品牌"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [{"text": "70", "start": 7, "end": 9}], "prompt": "屏幕尺寸"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [{"text": "70英寸", "start": 7, "end": 11}], "prompt": "尺码"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [{"text": "4K超高清", "start": 12, "end": 17}], "prompt": "分辨率"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [{"text": "Apple", "start": 0, "end": 5}, {"text": "苹果", "start": 6, "end": 8}], "prompt": "品牌"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [{"text": "iPhone 16 Pro", "start": 9, "end": 22}], "prompt": "商品"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [{"text": "256GB", "start": 29, "end": 34}], "prompt": "机身内存"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [{"text": "黑色", "start": 35, "end": 37}], "prompt": "颜色"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [{"text": "手机", "start": 56, "end": 58}], "prompt": "品类"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [{"text": "OPPO", "start": 0, "end": 4}], "prompt": "品牌"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [{"text": "Find X8", "start": 10, "end": 17}, {"text": "Find X8", "start": 37, "end": 44}], "prompt": "商品"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [{"text": "手机", "start": 17, "end": 19}], "prompt": "品类"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [{"text": "浮光白", "start": 44, "end": 47}], "prompt": "颜色"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [{"text": "12GB", "start": 48, "end": 52}], "prompt": "运行内存"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [{"text": "256GB", "start": 53, "end": 58}], "prompt": "机身内存"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [{"text": "12GB+256GB", "start": 48, "end": 58}], "prompt": "版本"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "分辨率"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "功效"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "品牌"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "品类"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "商品"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "尺码"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "机身内存"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "版本"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "类别"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "运行内存"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "颜色"}
+{"content": "旗舰柔雾玻璃呈现雾面丝绸质感光感更高级,手感不妥协", "result_list": [], "prompt": "香水彩妆"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "分辨率"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "品类"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "尺码"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "机身内存"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "版本"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "运行内存"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M01醉蔷薇", "result_list": [], "prompt": "颜色"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "分辨率"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "功效"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "品牌"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "品类"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "商品"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "尺码"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "机身内存"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "版本"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "类别"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "运行内存"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "颜色"}
+{"content": "旗舰金属边框航空铝合金。更牢固喷砂工艺。更平滑%坑弯拆裂力高达对比上代网件锟升", "result_list": [], "prompt": "香水彩妆"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "分辨率"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "品牌"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "品类"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "尺码"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "机身内存"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "版本"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "运行内存"}
+{"content": "CAREMiLLE珂曼奶油小方口红 雾面滋润保湿持久丝缎唇膏 M03赤茶", "result_list": [], "prompt": "颜色"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "功效"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "品类"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "商品"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "机身内存"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "版本"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "类别"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "运行内存"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "颜色"}
+{"content": "小米电视4A 70英寸 4K超高清 HDR 二级能效 2GB+16GB L70M5-4A 内置小爱 智能网络液晶平板教育电视", "result_list": [], "prompt": "香水彩妆"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "分辨率"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "功效"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "尺码"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "版本"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "类别"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "运行内存"}
+{"content": "Apple/苹果 iPhone 16 Pro（A3294）256GB 黑色钛金属 支持移动联通电信5G 双卡双待手机", "result_list": [], "prompt": "香水彩妆"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "分辨率"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "功效"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "品牌"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "品类"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "商品"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "尺码"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "机身内存"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "版本"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "类别"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "运行内存"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "颜色"}
+{"content": "感恩回馈即送豪华大礼包无线鼠标键盘膜(关注店升级无抟)鼠标垫分接器精美手提包包邮菁阜有4};赠送运费险运费险全店包邮发货", "result_list": [], "prompt": "香水彩妆"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [], "prompt": "分辨率"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [], "prompt": "功效"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [], "prompt": "尺码"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [], "prompt": "类别"}
+{"content": "OPPO【分期免息】Find X8手机 全网通5G双卡双待 AI拍照新机 Find X8浮光白 12GB+256GB 简配+全国联保+版本咨询客服", "result_list": [], "prompt": "香水彩妆"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "分辨率"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "功效"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "品牌"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "品类"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "商品"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "尺码"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "屏幕尺寸"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "机身内存"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "版本"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "类别"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "运行内存"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "颜色"}
+{"content": "品质保障售后无忧好品质。赶承诺。放心购买1536517天无理由退货15天内1年超长终身技术服务质量问题免费换质量服务保障成本价维修险^京东快递拍照验机购机即售后无忧快可次日达满意再发货赠运费险服务有保障", "result_list": [], "prompt": "香水彩妆"}
